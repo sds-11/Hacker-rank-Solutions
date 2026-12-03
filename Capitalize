@@ -1,0 +1,8 @@
+def solve(s):
+    correct=""
+    for i in range(len(s)):
+        if (i ==0 or s[i-1] == " "):
+            correct += s[i].upper()
+        else:
+            correct +=s[i]
+    return correct
