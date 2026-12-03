@@ -1,0 +1,6 @@
+import numpy
+n=9
+array=list(map(int,input().split()))
+array = numpy.array(array)
+array.shape = (3,3)
+print (array)
